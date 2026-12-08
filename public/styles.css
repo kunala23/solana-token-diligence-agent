@@ -1,0 +1,29 @@
+:root { color-scheme: light dark; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", sans-serif; line-height: 1.55; background: #0f172a; color: #e2e8f0; }
+main { max-width: 860px; margin: 0 auto; padding: 32px 20px 64px; }
+header h1 { font-size: 1.7rem; margin: 0 0 8px; }
+.sub { color: #94a3b8; margin: 4px 0; }
+.small { font-size: .85rem; }
+a { color: #38bdf8; }
+form { display: flex; gap: 8px; margin: 20px 0 10px; }
+input { flex: 1; padding: 12px 14px; font-size: 1rem; border-radius: 10px; border: 1px solid #334155; background: #1e293b; color: #f1f5f9; }
+button { padding: 12px 18px; font-size: 1rem; border: 0; border-radius: 10px; background: #0ea5e9; color: #fff; cursor: pointer; font-weight: 600; }
+button:disabled { opacity: .6; cursor: wait; }
+.examples { color: #94a3b8; font-size: .9rem; margin-bottom: 20px; }
+.examples button { background: #1e293b; color: #38bdf8; border: 1px solid #334155; padding: 5px 10px; font-size: .85rem; margin: 2px; }
+#status { padding: 14px 16px; border-radius: 10px; margin: 12px 0; }
+#status.loading { background: #1e293b; border: 1px solid #334155; }
+#status.error { background: #450a0a; border: 1px solid #7f1d1d; color: #fecaca; }
+#memo { background: #1e293b; border: 1px solid #334155; border-radius: 14px; padding: 8px 24px 20px; }
+#memo h1 { font-size: 1.35rem; border-bottom: 1px solid #334155; padding-bottom: 10px; }
+#memo h2 { font-size: 1.1rem; margin-top: 22px; color: #7dd3fc; }
+#memo blockquote { border-left: 3px solid #f59e0b; margin: 12px 0; padding: 8px 14px; background: #451a03; border-radius: 0 8px 8px 0; }
+#memo code { background: #0f172a; padding: 1px 6px; border-radius: 5px; font-size: .88em; word-break: break-all; }
+#memo li { margin: 4px 0; }
+#memo .muted { color: #94a3b8; font-size: .85rem; }
+details { margin-top: 16px; }
+pre { background: #0f172a; padding: 14px; border-radius: 10px; overflow: auto; font-size: .8rem; max-height: 420px; }
+footer { margin-top: 36px; color: #64748b; font-size: .85rem; border-top: 1px solid #334155; padding-top: 16px; }
+.hidden { display: none; }
+@media (max-width: 600px) { form { flex-direction: column; } }

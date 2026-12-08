@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Solana Token Diligence Agent</title>
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<main>
+  <header>
+    <h1>🔍 Solana Token Diligence Agent</h1>
+    <p class="sub">Paste a ticker or a Solana mint address. The agent gathers price, liquidity, holder
+    concentration, security flags and comparables — then writes a short memo where
+    <strong>every figure links to the data behind it</strong>.</p>
+    <p class="sub small">Data by <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener">CoinGecko API</a>
+    · pools by <a href="https://www.geckoterminal.com" target="_blank" rel="noopener">GeckoTerminal</a>
+    · on-chain facts by <a href="https://docs.solana.com/api/http" target="_blank" rel="noopener">Solana RPC</a></p>
+  </header>
+
+  <form id="form">
+    <input id="q" type="text" placeholder="BONK, USDC, or a mint address…" autocomplete="off" spellcheck="false">
+    <button type="submit" id="go">Run diligence</button>
+  </form>
+  <div class="examples">
+    Try:
+    <button type="button" data-q="EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v">USDC</button>
+    <button type="button" data-q="BONK">BONK</button>
+    <button type="button" data-q="So11111111111111111111111111111111111111112">wSOL</button>
+    <button type="button" data-q="bitcoin">bitcoin (non-Solana)</button>
+  </div>
+
+  <section id="status" class="hidden"></section>
+  <article id="memo" class="hidden"></article>
+  <details id="raw" class="hidden">
+    <summary>Raw memo data (JSON)</summary>
+    <pre id="rawjson"></pre>
+  </details>
+
+  <footer>
+    <p>Built for the Superteam Earn × CoinGecko hackathon — “Long Tail: AI Agents with CoinGecko Data” (1–15 Dec 2026).
+    No API key required: the app runs entirely on public CoinGecko, GeckoTerminal and Solana RPC endpoints.
+    An optional LLM (any OpenAI-compatible endpoint) drafts memo prose from fetched facts only; without it, a deterministic template memo is used. No figure is ever invented.</p>
+  </footer>
+</main>
+<script src="/app.js"></script>
+</body>
+</html>
